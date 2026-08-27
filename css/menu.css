@@ -1,0 +1,68 @@
+/* Página de menú — estilos específicos (importa css/base.css primero) */
+
+.menu-note {
+  padding-top: var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--fs-small);
+  font-style: italic;
+}
+
+.menu-category { padding-block: var(--space-6); }
+.menu-category:nth-of-type(even) { background: var(--color-bg-raised); }
+
+.category-label {
+  display: flex; align-items: baseline; gap: var(--space-2);
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  margin-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-3);
+}
+.category-label span {
+  font-family: var(--font-body);
+  font-size: var(--fs-eyebrow);
+  color: var(--color-accent);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.dish-list { display: flex; flex-direction: column; gap: var(--space-5); }
+
+.dish-row {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) 1fr;
+  gap: var(--space-4);
+  align-items: center;
+}
+.dish-row--reverse { grid-template-columns: 1fr minmax(0, 340px); }
+.dish-row--reverse img { order: 2; }
+.dish-row--reverse .dish-copy { order: 1; text-align: right; }
+.dish-row--reverse .dish-heading { justify-content: flex-end; }
+
+.dish-row img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.dish-heading { display: flex; align-items: baseline; gap: var(--space-2); flex-wrap: wrap; }
+.dish-heading h3 { font-size: var(--fs-h3); }
+.dish-price {
+  font-family: var(--font-display);
+  color: var(--color-accent-dark);
+  font-size: 1.15rem;
+}
+.dish-copy p { color: var(--color-text-secondary); margin-top: 0.5rem; }
+
+@media (max-width: 720px) {
+  .dish-row, .dish-row--reverse {
+    grid-template-columns: 1fr;
+    text-align: left !important;
+  }
+  .dish-row--reverse img,
+  .dish-row--reverse .dish-copy { order: initial; }
+  .dish-row--reverse .dish-heading { justify-content: flex-start; }
+  .category-label { font-size: var(--fs-h3); }
+}

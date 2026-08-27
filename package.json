@@ -1,0 +1,9 @@
+{
+  "name": "mamboreta-coffee",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend estático de Mamboretá Coffee con funciones serverless en /api para Vercel.",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservaciones — Mamboretá Coffee</title>
+    <meta name="description" content="Reserva tu mesa en Mamboretá Coffee, Durango. Confirmamos por correo o teléfono en las próximas horas.">
+    <link rel="icon" type="image/png" href="images/LogoMamboreta.png">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/reservaciones.css">
+</head>
+
+<body id="top">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+        <div class="container nav">
+            <a href="index.html" class="nav-brand">
+                <img src="images/logo.png" alt="">
+                <span>Mamboretá</span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-group" aria-label="Abrir menú de navegación">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+            <div class="nav-group" id="nav-group">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="menu.html">Menú</a></li>
+                    <li><a href="resenas.html">Reseñas</a></li>
+                </ul>
+                <div class="nav-auth">
+                    <a href="reservaciones.html" class="btn btn-primary" aria-current="page">Reservar mesa</a>
+                    <a href="ingresar.html">Ingresar</a>
+                    <a href="registrarse.html">Registrarse</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container page-hero-inner reveal">
+            <span class="eyebrow eyebrow--on-dark">Reservaciones</span>
+            <h1>Asegura tu mesa</h1>
+            <p>Cuéntanos cuándo vienes y para cuántas personas. Confirmamos por correo o teléfono en las próximas horas.</p>
+        </div>
+    </section>
+
+    <main id="contenido">
+        <section class="reservation-section">
+            <div class="container reservation-grid">
+                <div class="reservation-info reveal">
+                    <span class="eyebrow">Antes de reservar</span>
+                    <h2>Mesas limitadas, sobre todo los fines de semana</h2>
+                    <p>Si necesitas cambiar la hora o el número de personas después de reservar, escríbenos directamente por teléfono.</p>
+                    <ul class="info-list">
+                        <li>
+                            <strong>Horario</strong>
+                            <span>Lunes a domingo, 8:30 a.m. – 10:00 p.m.</span>
+                        </li>
+                        <li>
+                            <strong>Grupos</strong>
+                            <span>Hasta 10 personas por mesa. Para grupos más grandes, llámanos.</span>
+                        </li>
+                        <li>
+                            <strong>Dirección</strong>
+                            <span>C. Aquiles Serdán 1225, Madrazo, Durango, Dgo.</span>
+                        </li>
+                        <li>
+                            <strong>Teléfono</strong>
+                            <span><a href="tel:+526185180979">+52 (618) 518 09 79</a></span>
+                        </li>
+                    </ul>
+                </div>
+
+                <form class="form-card reveal" id="reservationForm" data-api="/api/reservations" data-success="Reservación recibida. Te confirmamos por correo en las próximas horas.">
+                    <h2>Reservar una mesa</h2>
+                    <div class="field">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                    </div>
+                    <div class="field">
+                        <label for="correo">Correo</label>
+                        <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                    </div>
+                    <div class="field">
+                        <label for="telefono">Número de teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="618 123 4567" required>
+                    </div>
+                    <div class="field">
+                        <label for="personas">Número de personas</label>
+                        <input type="number" id="personas" name="personas" min="1" max="10" placeholder="2" required>
+                    </div>
+                    <div class="field">
+                        <label for="fecha">Fecha y hora</label>
+                        <input type="datetime-local" id="fecha" name="fecha" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Confirmar reservación</button>
+                    <p class="form-note" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <section class="contact-block">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow eyebrow--on-dark">Visítanos</span>
+                <h2>Horario y ubicación</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <h4>Dirección</h4>
+                    <p>C. Aquiles Serdán 1225, Madrazo<br>34075 Durango, Dgo.</p>
+                </div>
+                <div class="contact-item">
+                    <h4>Horario</h4>
+                    <p>Lunes a domingo<br>8:30 a.m. – 10:00 p.m.</p>
+                </div>
+                <div class="contact-item">
+                    <h4>Teléfono</h4>
+                    <p><a href="tel:+526185180979">+52 (618) 518 09 79</a></p>
+                </div>
+                <div class="contact-item">
+                    <h4>Redes sociales</h4>
+                    <div class="social-row">
+                        <a class="social-btn" href="https://www.facebook.com/MamboretaCoffee/?locale=es_LA" target="_blank" rel="noopener" aria-label="Mamboretá Coffee en Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.9 21v-7.6h2.55l.38-2.96h-2.93V8.53c0-.86.24-1.44 1.47-1.44h1.57V4.44c-.27-.04-1.2-.12-2.28-.12-2.26 0-3.8 1.38-3.8 3.91v2.18H8.4v2.96h2.46V21h3.04z"/></svg>
+                        </a>
+                        <a class="social-btn" href="https://www.instagram.com/mamboretacoffee/?hl=es" target="_blank" rel="noopener" aria-label="Mamboretá Coffee en Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.7" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Mamboretá Coffee. Café, brunch y cena.</p>
+                <a class="back-to-top" href="#top" aria-label="Volver arriba">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/forms.js"></script>
+</body>
+
+</html>

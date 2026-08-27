@@ -1,0 +1,36 @@
+/* Página de reseñas — estilos específicos (importa css/base.css primero) */
+
+.review-section { padding-block: var(--space-7); }
+.review-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.testimonial {
+  border-left: 3px solid var(--color-accent);
+  padding-left: var(--space-3);
+  margin: var(--space-3) 0;
+}
+.testimonial p {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-style: italic;
+  color: var(--color-text-primary);
+  margin-bottom: 0.5rem;
+}
+.testimonial cite {
+  font-style: normal;
+  font-size: var(--fs-small);
+  color: var(--color-text-secondary);
+  font-weight: 600;
+}
+
+.review-note { color: var(--color-text-muted); font-size: var(--fs-small); margin-top: var(--space-3); }
+
+.form-card h2 { margin-bottom: var(--space-3); }
+
+@media (max-width: 900px) {
+  .review-grid { grid-template-columns: 1fr; }
+}
