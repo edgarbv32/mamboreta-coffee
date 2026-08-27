@@ -2,6 +2,8 @@
 
 Sitio web de **Mamboretá Coffee**, cafetería/brunch ubicada en Durango, México. Frontend estático (HTML, CSS y JavaScript vanilla) con funciones serverless en `/api`, listo para desplegarse en [Vercel](https://vercel.com).
 
+**Demo en vivo:** [mamboreta-coffee.vercel.app](https://mamboreta-coffee.vercel.app)
+
 ## Estructura del proyecto
 
 ```
@@ -49,7 +51,9 @@ Esto levanta el sitio junto con las funciones de `/api` en `http://localhost:300
 
 ## Despliegue
 
-El proyecto está preparado para desplegarse directamente en Vercel:
+El proyecto ya está publicado en Vercel: [mamboreta-coffee.vercel.app](https://mamboreta-coffee.vercel.app)
+
+Para volver a desplegar tras hacer cambios:
 
 ```bash
 vercel --prod
